@@ -9,6 +9,7 @@
         </style>
         <script>
 
+            // hide every 'div' and display wanted page
             function showPage(page) {
                 document.querySelectorAll('div').forEach(div => {
                     div.style.display = 'none';
@@ -16,6 +17,7 @@
                 document.querySelector(`#${page}`).style.display = 'block';
             }
 
+            // add 'onclick' connected to 'showPage' fun to every button
             document.addEventListener('DOMContentLoaded', function() {
                 document.querySelectorAll('button').forEach(button => {
                     button.onclick = function() {
