@@ -4,7 +4,7 @@
         <script src="https://unpkg.com/react@17/umd/react.production.min.js" crossorigin></script>
         <script src="https://unpkg.com/react-dom@17/umd/react-dom.production.min.js" crossorigin></script>
         <script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
-        <title>Hello</title>
+        <title>Hello React</title>
     </head>
     <body>
 
@@ -17,10 +17,20 @@
                 );
             }
 
+            function Power(props) {
+                const num = parseInt(props.num)
+                return (
+                    <p>Power of <b>{num}</b> is <b>{num * num}</b></p>
+                );
+            }
+
             function App() {
                 return (
                     <div>
                         <Hello name="Bady"/>
+                        <Hello name="Jack"/>
+
+                        <Power num="3"/>
                     </div>
                 );
 

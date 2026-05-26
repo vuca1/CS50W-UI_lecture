@@ -11,12 +11,6 @@
         <div id="app"></div>
 
         <script type="text/babel">
-            function Hello(props) {
-                return (
-                    <h1>Heisann {props.name}!</h1>
-                );
-            }
-
             function App() {
 
                 const [count, setCount] = React.useState(0);
@@ -32,14 +26,6 @@
                     </div>
                 );
 
-
-                // const x = 1;
-                // const y = 2;
-                // return(
-                //     <div>
-                //         Hello bady! | equation:{x + y}
-                //     </div>
-                // );
             }
 
             ReactDOM.render(<App />, document.querySelector('#app'));
