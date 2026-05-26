@@ -6,14 +6,13 @@
 
             window.onscroll = () => {
                 if (window.innerHeight + window.scrollY >= document.body.offsetHeight) {
-                    document.querySelector('body').style.background = 'yellow';
-                    document.querySelector('body').style.color = 'brown';
-                }
-                else {
-                    document.querySelector('body').style.background = 'white';
+                    document.querySelector('body').style.color = 'white';
+                    document.querySelector('body').style.background = 'black';
+                } else {
                     document.querySelector('body').style.color = 'black';
+                    document.querySelector('body').style.background = 'white';
                 }
-            };
+            }
 
         </script>
     </head>

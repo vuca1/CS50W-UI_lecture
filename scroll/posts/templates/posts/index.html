@@ -55,6 +55,12 @@
             // When DOM loads, render the first 20 posts
             document.addEventListener('DOMContentLoaded', load);
 
+            window.onscroll = () => {
+                if (window.innerHeight + window.scrollY >= document.body.offsetHeight) {
+                    load();
+                }
+            }
+
             // If scrolled to bottom, load the next 20 posts
             window.onscroll = () => {
                 if (window.innerHeight + window.scrollY >= document.body.offsetHeight) {
